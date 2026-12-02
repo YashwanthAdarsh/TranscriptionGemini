@@ -1,0 +1,12 @@
+Response 1: Full Transcription + Diarization
+
+[00:00 - 00:02] Speaker 1, Judge: The court is now in session.
+[00:02 - 00:05] Speaker 1, Judge: Counsel, please state your name for the record.
+[00:06 - 00:07] Speaker 2, Lead Counsel: Good morning, Your Honor.
+[00:08 - 00:11] Speaker 2, Lead Counsel: I am Priya Sharma, appearing for the petitioner.
+[00:12 - 00:12] Speaker 1, Judge: Thank you.
+[00:13 - 00:15] Speaker 1, Judge: Please proceed with your opening submission.
+
+Response 2: Summary of Transcription
+
+The court session is called to order by the judge, who asks counsel to state their name for the record. Priya Sharma introduces herself as the counsel appearing for the petitioner and is invited by the judge to begin her opening submission.
