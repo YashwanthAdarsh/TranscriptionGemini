@@ -23,7 +23,7 @@ Enter the same `APP_ACCESS_KEY` in the "Access key" box in the UI.
 | Command | What it does |
 |---|---|
 | `npm run dev` | development server |
-| `npm test` | 36 unit tests (security helpers and the output parser) |
+| `npm test` | 37 unit tests (security helpers and the output parser) |
 | `npm run typecheck` | TypeScript check |
 | `npm run build` | production build (also runs lint) |
 
@@ -32,7 +32,9 @@ Enter the same `APP_ACCESS_KEY` in the "Access key" box in the UI.
 |---|---|---|
 | `GOOGLE_API_KEY` | yes | Gemini API key |
 | `APP_ACCESS_KEY` | **yes in production** | shared key the browser sends as `x-access-key`; the API refuses to run in production without it |
-| `GEMINI_MODEL` | no | default `gemini-3.5-flash` |
+| `GEMINI_MODEL` | no | default `gemini-3.5-flash-lite` (fast); `gemini-3.5-flash` is more accurate but slower |
+| `GEMINI_FALLBACK_MODEL` | no | used once if the main model is overloaded (503), rate limited (429) or retired (404); default `gemini-3.5-flash` |
+| `GEMINI_THINKING_LEVEL` | no | `minimal` (default), `low`, `medium`, `high`, or `default` to leave the model's own setting |
 | `MAX_AUDIO_MB` | no | upload limit, default 15 |
 | `RATE_LIMIT_PER_MINUTE` | no | per-client limit, default 5 |
 

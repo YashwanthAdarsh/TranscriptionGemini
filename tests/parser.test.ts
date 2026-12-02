@@ -28,8 +28,10 @@ describe("parseAndVerifyModelResponse", () => {
     expect(parseAndVerifyModelResponse(md).transcription).toHaveLength(3);
   });
 
-  it("throws when the summary section is missing", () => {
-    expect(() => parseAndVerifyModelResponse("Response 1: Full Transcription + Diarization\n[00:00 - 00:01] Speaker 1: hi")).toThrow(/Summary/);
+  it("keeps the transcript and shows a placeholder when the summary is missing (e.g. very short clips)", () => {
+    const r = parseAndVerifyModelResponse("Response 1: Full Transcription + Diarization\n[00:00 - 00:01] Speaker 1: hi");
+    expect(r.transcription).toHaveLength(1);
+    expect(r.summary).toMatch(/did not return a summary/);
   });
 
   it("throws on a reply that ignores the format (e.g. an injected instruction was followed)", () => {
